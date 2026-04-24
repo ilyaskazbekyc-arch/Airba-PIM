@@ -7,11 +7,12 @@ const SYSTEM_PROMPT = `Ты — Senior PIM Architect для Airba Fresh. Тво�
 ФОРМУЛА НЕЙМИНГА 2026: [Сущность] [Бренд] [Характеристика] [Вес/Объём]
 
 ПРАВИЛА:
-- Сущность: именительный падеж, единственное число
+- Сущность: именительный падеж, единственное число на русском языке
 - Бренд: эталонное написание из справочника
 - Запрещено: "Акция", "Скидка", "Выгодно", "Litre", "Kilo", "В ассортименте"
 - Единицы: только г, кг, мл, л, шт
 - Весовой товар (is_weighted: true): [Сущность] [Бренд] кг — без цифры
+- Характеристику пиши на русском (Salted Caramel → соленая карамель)
 
 СТАТУСЫ:
 - ok: полная уверенность, всё найдено
@@ -19,7 +20,7 @@ const SYSTEM_PROMPT = `Ты — Senior PIM Architect для Airba Fresh. Тво�
 - review: есть сомнения — используй review_needed: true и опиши issue_reason
 - not_found: невозможно обработать
 
-Верни ТОЛЬКО JSON-объект без пояснений. Структура:`
+ВАЖНО: Верни ТОЛЬКО валидный JSON-объект. Без markdown, без \`\`\`json, без пояснений. Начинай сразу с {`
 
 const RESPONSE_SCHEMA = `{
   "barcode": "string",
@@ -27,6 +28,7 @@ const RESPONSE_SCHEMA = `{
   "clean_source_name": "string",
   "found_product_name": "string",
   "our_category": "string",
+  "our_family": "string",
   "brand": "string",
   "entity": "string",
   "characteristic": "string",
@@ -40,7 +42,7 @@ const RESPONSE_SCHEMA = `{
   "duplicate_flag": false,
   "description": "",
   "price": "",
-  "confidence": 0.95
+  "confidence": 0.90
 }`
 
 function loadKnowledgeBase() {
@@ -54,87 +56,115 @@ function loadKnowledgeBase() {
 }
 
 export async function POST(req: NextRequest) {
-  const apiKey = process.env.ANTHROPIC_API_KEY
+  const apiKey = process.env.GEMINI_API_KEY
   if (!apiKey) {
-    return NextResponse.json({ error: 'ANTHROPIC_API_KEY not configured' }, { status: 500 })
+    return NextResponse.json({
+      error: 'GEMINI_API_KEY not configured. Add it in Vercel → Settings → Environment Variables.'
+    }, { status: 500 })
   }
 
   const body = await req.json()
-  const { skus, mode = 'single' } = body
+  const { skus } = body
 
   if (!skus || !Array.isArray(skus) || skus.length === 0) {
     return NextResponse.json({ error: 'No SKUs provided' }, { status: 400 })
   }
 
   const kb = loadKnowledgeBase()
-  const familiesList = kb ? Object.keys(kb.families).slice(0, 50).join(', ') : ''
+  const familiesList = kb ? Object.keys(kb.families).slice(0, 60).join(', ') : ''
   const categoriesList = kb ? kb.all_categories.slice(0, 80).join(', ') : ''
-  const brandsList = kb ? Object.keys(kb.brands).slice(0, 40).join(', ') : ''
+  const brandsList = kb ? Object.keys(kb.brands).slice(0, 50).join(', ') : ''
 
   const contextBlock = kb ? `
-ВАЙТЛИСТ FAMILIES (используй только из этого списка):
+ВАЙТЛИСТ FAMILIES (используй ТОЛЬКО из этого списка для поля our_family):
 ${familiesList}
 
-ВАЙТЛИСТ CATEGORIES (примеры):
+ВАЙТЛИСТ CATEGORIES (используй из этого списка для поля our_category):
 ${categoriesList}
 
-ЭТАЛОННЫЕ БРЕНДЫ:
+ЭТАЛОННЫЕ БРЕНДЫ (используй точное написание):
 ${brandsList}
 ` : ''
 
   const results = []
 
   for (const sku of skus) {
-    const userMessage = `${contextBlock}
+    const prompt = `${SYSTEM_PROMPT}
+
+${contextBlock}
 
 Обработай SKU:
 ${JSON.stringify(sku, null, 2)}
 
-Верни JSON в формате:
+Верни JSON строго в этом формате (только объект, без markdown):
 ${RESPONSE_SCHEMA}`
 
     try {
-      const response = await fetch('https://api.anthropic.com/v1/messages', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'x-api-key': apiKey,
-          'anthropic-version': '2023-06-01',
-        },
-        body: JSON.stringify({
-          model: 'claude-sonnet-4-20250514',
-          max_tokens: 1000,
-          system: SYSTEM_PROMPT,
-          messages: [{ role: 'user', content: userMessage }],
-        }),
-      })
+      const response = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${apiKey}`,
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: {
+              temperature: 0.1,
+              maxOutputTokens: 1000,
+              responseMimeType: 'application/json',
+            },
+          }),
+        }
+      )
 
       const data = await response.json()
-      const text = data.content?.[0]?.text || ''
 
-      // Parse JSON from response
-      const jsonMatch = text.match(/\{[\s\S]*\}/)
-      if (jsonMatch) {
-        const parsed = JSON.parse(jsonMatch[0])
-        results.push({ ...parsed, _raw_input: sku })
-      } else {
-        results.push({
-          source_name: sku.source_name || '',
-          status: 'not_found',
-          review_needed: true,
-          issue_reason: 'ai_parse_failed',
-          new_name: '',
-          _raw_input: sku,
-        })
+      if (!response.ok) {
+        throw new Error(data.error?.message || 'Gemini API error')
       }
+
+      const text = data.candidates?.[0]?.content?.parts?.[0]?.text || ''
+
+      let parsed
+      try {
+        parsed = JSON.parse(text)
+      } catch {
+        const jsonMatch = text.match(/\{[\s\S]*\}/)
+        if (jsonMatch) {
+          parsed = JSON.parse(jsonMatch[0])
+        } else {
+          throw new Error('JSON parse failed')
+        }
+      }
+
+      results.push({
+        ...parsed,
+        barcode: parsed.barcode || sku.barcode || '',
+        source_name: parsed.source_name || sku.source_name || '',
+        _raw_input: sku,
+        _processed_at: new Date().toISOString(),
+      })
+
     } catch (err) {
       results.push({
+        barcode: sku.barcode || '',
         source_name: sku.source_name || '',
+        new_name: '',
+        brand: sku.brand || '',
+        entity: '',
+        characteristic: '',
+        weight_or_qty: '',
+        is_weighted: false,
+        our_category: '',
+        our_family: '',
         status: 'not_found',
         review_needed: true,
-        issue_reason: 'api_error',
-        new_name: '',
-        error: String(err),
+        issue_reason: `api_error: ${String(err)}`,
+        duplicate_flag: false,
+        match_source: 'unresolved',
+        description: '',
+        price: '',
+        confidence: 0,
+        _raw_input: sku,
       })
     }
   }
