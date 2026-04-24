@@ -1,0 +1,2537 @@
+{
+  "families": {
+    "af_bread_products": {
+      "count": 68,
+      "sample_names": [
+        "Багет от пекарни Airba Fresh французский 350 г",
+        "Батон от пекарни Airba Fresh пшеничный сливочный 400 г"
+      ],
+      "categories": [
+        "af_bread_from_airbafresh",
+        "af_in_a_cut_and_for_sandwich",
+        "af_from_whole_grain_flour",
+        "af_fresh_bread",
+        "af_lavash_and_cakes",
+        "af_pastries_and_desserts_for_tea",
+        "af_with_fillers",
+        "af_classical",
+        "af_on_the_sourdough_craft",
+        "af_product_for",
+        "af_buns_croissants_and_brioches"
+      ]
+    },
+    "af_lemonades_tea_kvass_family": {
+      "count": 219,
+      "sample_names": [
+        "Напиток Coca-Cola газированный без сахара ж/б 450 мл",
+        "Лимонад Lapochka guava kaffir lime lives натуральный 100% 330 мл"
+      ],
+      "categories": [
+        "af_sokom_containing_drinks",
+        "af_energy",
+        "af_useful",
+        "af_cold_teas_and_coffee",
+        "af_kvass_and_comable",
+        "af_lemonades_and_tonics"
+      ]
+    },
+    "af_eggs_family": {
+      "count": 25,
+      "sample_names": [
+        "Яйцо Airba Fresh фермерское отборное 10 шт",
+        "Яйцо Airba Fresh перепелиное 20 шт"
+      ],
+      "categories": [
+        "af_egg",
+        "af_farm_dairy_products",
+        "af_farm_shop"
+      ]
+    },
+    "af_water_family": {
+      "count": 91,
+      "sample_names": [
+        "Вода Асем-ай Сарыагаш газированная минеральная 1.5 л",
+        "Вода Алекс минеральная газированная 1.5 л"
+      ],
+      "categories": [
+        "af_therapeutic",
+        "af_mineral",
+        "af_grocery_everything_at_hand",
+        "af_drumic_drinking",
+        "af_sparkling_water",
+        "af_water_without_gas"
+      ]
+    },
+    "af_cheese_family": {
+      "count": 216,
+      "sample_names": [
+        "Сыр Hochland плавленый Фетакса 200 г",
+        "Сыр Савушкин Sveza фета рассольный мягкий 200 г"
+      ],
+      "categories": [
+        "af_farm_dairy_products",
+        "af_feta_cheese",
+        "af_smoked_suluguni_chechil",
+        "af_solid",
+        "af_with_mold",
+        "af_semi_hard",
+        "af_cheese_and_milk_symphony",
+        "af_cream_cheese",
+        "af_goat_sheep_milk",
+        "af_parmesan",
+        "af_soft_melted",
+        "af_vegetable_cheese",
+        "af_mozzarella_burrata_strachatella"
+      ]
+    },
+    "af_thick_yogurt_family": {
+      "count": 98,
+      "sample_names": [
+        "Йогурт Teos греческий Клубника 2% 140 г",
+        "Йогурт Teos греческий вишня 2.0% 140 г"
+      ],
+      "categories": [
+        "af_jogurt_is_thick",
+        "af_farm_dairy_products"
+      ]
+    },
+    "af_cottage_cheese_family": {
+      "count": 50,
+      "sample_names": [
+        "Творог Airba Fresh фермерский 1% 400 г",
+        "Творог Мама Лама с черникой 3.8% 100 г"
+      ],
+      "categories": [
+        "af_cottage_cheese",
+        "af_farm_dairy_products",
+        "af_cheese_and_milk_symphony"
+      ]
+    },
+    "af_dried_fruits_family": {
+      "count": 47,
+      "sample_names": [
+        "Финики Airba Fresh королевские 200 г",
+        "Изюм Expert черный 200 г"
+      ],
+      "categories": [
+        "af_farm_fruit_snacks",
+        "af_dried_fruits",
+        "af_a_storehouse_of_strength_and_health"
+      ]
+    },
+    "af_nuts_family": {
+      "count": 60,
+      "sample_names": [
+        "Миндаль Airba Fresh сырой 200 г",
+        "Кешью Expert очищенный нежареный 200 г"
+      ],
+      "categories": [
+        "af_ledes_drage",
+        "af_nuts",
+        "af_a_storehouse_of_strength_and_health"
+      ]
+    },
+    "af_sunflower_seeds_seeds_family": {
+      "count": 17,
+      "sample_names": [
+        "Семечки Airba Fresh тыквенные 200 г",
+        "Кунжут Expert белый очищенный сырой 200 г"
+      ],
+      "categories": [
+        "af_seeds_seeds",
+        "af_a_storehouse_of_strength_and_health"
+      ]
+    },
+    "af_peas_corn_beans_family": {
+      "count": 37,
+      "sample_names": [
+        "Горошек Bonduelle молодой 400 г",
+        "Кукуруза Bonduelle консервированная молодая 212 мл"
+      ],
+      "categories": [
+        "af_peas_corn_beans"
+      ]
+    },
+    "af_spices_and_herbs_family": {
+      "count": 53,
+      "sample_names": [
+        "Чеснок Kotanyi измельченный 28 г",
+        "Паприка Kotanyi копченая молотая 25 г"
+      ],
+      "categories": [
+        "af_spices_and_spices"
+      ]
+    },
+    "af_sugar_free_confectionery_products_family": {
+      "count": 32,
+      "sample_names": [
+        "Конфеты Победа Charged вафельные в молочном шоколаде без добавления сахара 150 г",
+        "Конфеты Победа Charged вафельные в горьком шоколаде без добавления сахара 150 г"
+      ],
+      "categories": [
+        "af_biscuit",
+        "af_cupcakes_muffins",
+        "af_candies_by_weight",
+        "af_cakes",
+        "af_confectionery",
+        "af_pies_stroll",
+        "af_pies_and_desserts"
+      ]
+    },
+    "af_pasta_family": {
+      "count": 145,
+      "sample_names": [
+        "Макароны Султан спагетти 400 г",
+        "Макароны Султан Спираль 400 г"
+      ],
+      "categories": [
+        "af_products_sales",
+        "af_pasta"
+      ]
+    },
+    "af_common_family": {
+      "count": 649,
+      "sample_names": [
+        "Палочки крабовые Санта Бремор Королевский краб с мясом краба 250 г",
+        "Сливки Dongsuh Фрима сухие 500 г"
+      ],
+      "categories": [
+        "af_gingerbread",
+        "af_other_fresh_vegetables",
+        "af_liqueurs",
+        "af_sponges_washcloths",
+        "af_salted_tomatoes",
+        "af_pies_stroll_ready_food",
+        "af_a_piece_of_italy",
+        "af_stern_cats",
+        "af_seasonings",
+        "af_oriental_sweets",
+        "af_sandwiches_paninis_and_burgers",
+        "af_product_for",
+        "af_creams_lotions",
+        "af_farm_dairy_products",
+        "af_new_vodka",
+        "af_taste_of_the_steppes_and_traditions",
+        "af_national_drinks",
+        "af_for_clothes_and_linen",
+        "af_salads_from_the_chefs",
+        "af_national_desserts",
+        "af_balms_and_conditioners",
+        "af_masks_scrubs",
+        "af_for_cleaning_washing_machines",
+        "af_new_tequila",
+        "af_jam_without_sugar",
+        "af_from_fish",
+        "af_ice",
+        "af_lip_care",
+        "af_chocolate_eggs",
+        "af_corn_legumes_asparagus",
+        "af_from_scale_and_pollution",
+        "af_crab_sticks",
+        "af_soju",
+        "af_antiseptic",
+        "af_farm_vegetables_fruits",
+        "af_dried_fruits",
+        "af_toys_for_cats",
+        "af_childrens_first_aid_kit",
+        "af_kitchen_accessories",
+        "af_hot_dishes_straight_from_the_kitchen",
+        "af_cheese_and_milk_symphony",
+        "af_not_for_sale",
+        "af_vegetables_canned_food",
+        "af_vegetable_cutlets",
+        "af_exotic",
+        "af_cabbage_pumpkin",
+        "af_womens",
+        "af_new_toothpaste",
+        "af_paper_towels",
+        "af_blanks_cuts",
+        "af_tinctures",
+        "af_a_storehouse_of_strength_and_health",
+        "af_beefsteaks",
+        "af_peanut_paste",
+        "af_festive_sweets",
+        "af_paste",
+        "af_for_the_holiday",
+        "af_asian",
+        "af_kozinaki_halva",
+        "af_baby_drinks",
+        "af_croissants",
+        "af_creams_and_serums",
+        "af_capsules_for_washing",
+        "af_fish",
+        "af_pastries_and_desserts_for_tea",
+        "af_nuts",
+        "af_cooking_dishes",
+        "af_salad_mixture",
+        "af_pepper_eggplant_zucchini",
+        "af_pasta",
+        "af_pizza",
+        "af_vegetable_pickles",
+        "af_dry_cream",
+        "af_mugs",
+        "af_products_sales",
+        "af_food_storage",
+        "af_table_setting",
+        "af_non_alcoholic_wine",
+        "af_mushrooms",
+        "af_rolls_sushi",
+        "af_milk_condensed_and_cocktails",
+        "af_new_shampoos",
+        "af_greenery",
+        "af_nonalcoholic_beer",
+        "af_cabbage_rolls_dolma",
+        "af_new_cognac",
+        "af_sauerkraut_and_kimchi",
+        "af_fast_and_tasty",
+        "af_strips_nuggets_and_chicken_popcorn",
+        "af_desserts_puddings_jelly",
+        "af_biscuits_rolls",
+        "af_spreads_margarines",
+        "af_spices_and_spices",
+        "af_shower_gels_mousses",
+        "af_pickles_marinade",
+        "af_07e5_11ed_94e6_000c29c06bc6",
+        "af_carrot",
+        "af_appetizers_and_salads",
+        "af_cotton_candy",
+        "af_candy_sets",
+        "af_fruit_ice",
+        "af_cocktails",
+        "af_chilled_fish",
+        "af_shrimp_lobster_sea_cocktails",
+        "af_onion_garlic",
+        "af_tarts_tartlets_and_grissini",
+        "af_sephir_meringue",
+        "af_turkish_delight",
+        "af_potatoes_battles",
+        "af_vitamins",
+        "af_radish_radishes_celery",
+        "af_fruits_berries",
+        "af_main_courses",
+        "af_powers_and_gels",
+        "af_chocolate_bars",
+        "af_new_rom",
+        "af_sorbet",
+        "af_baked_goods_with_filling",
+        "af_farm_meat_products",
+        "af_marinades",
+        "af_new_whiskey",
+        "af_for_babies",
+        "af_soap",
+        "af_knives_graters_boards",
+        "af_for_a_picnic",
+        "af_diapers",
+        "af_berries",
+        "af_panini_and_sandwiches_airba_fresh",
+        "af_new_gin",
+        "af_aperitifs",
+        "af_chocolate_paste",
+        "af_vegetable_sauces_and_dressings",
+        "af_drinking_with_additives",
+        "af_soups_and_second_dishes",
+        "af_white_wine",
+        "af_hearty_baked_goods_from_our_bakery",
+        "af_paning"
+      ]
+    },
+    "af_plant_milk_family": {
+      "count": 55,
+      "sample_names": [
+        "Напиток Green milk овсяный обогащенный Ca и витаминами 1 л",
+        "Молоко Aroy-D кокосовое 1 л"
+      ],
+      "categories": [
+        "af_coconut_milk",
+        "af_vegetable_milk"
+      ]
+    },
+    "af_shrimp_and_sea_cocktails_family": {
+      "count": 11,
+      "sample_names": [
+        "Креветки Kingfisher королевские свежемороженые без головы 21/25 кг",
+        "Креветки Elite Fish в панцире премиум замороженные кг"
+      ],
+      "categories": [
+        "af_shrimp_lobster_sea_cocktails"
+      ]
+    },
+    "af_diet_bars_family": {
+      "count": 37,
+      "sample_names": [
+        "Батончик Fitness злаковый с клубникой обогащенный витаминами 23.5 г",
+        "Батончик Nut&Go миндально-арахисовый с арахисовой пастой 36 г"
+      ],
+      "categories": [
+        "af_protein_bars",
+        "af_bats_with_power"
+      ]
+    },
+    "af_juices_nectars_and_compotes_family": {
+      "count": 123,
+      "sample_names": [
+        "Сок Piko Апельсин 2 л",
+        "Сок Gracio апельсин 950 мл"
+      ],
+      "categories": [
+        "af_natural_juices",
+        "af_morning_starts_with_airba_fresh",
+        "af_compotes",
+        "af_nectars",
+        "af_farm_drinks",
+        "af_sokom_containing_drinks",
+        "af_baby_drinks"
+      ]
+    },
+    "af_cookie_family": {
+      "count": 154,
+      "sample_names": [
+        "Печенье Lovita Classic Cookies с кусочками глазури 150 г",
+        "Печенье Любятово сахарное топленое молоко 267 г"
+      ],
+      "categories": [
+        "af_biscuit",
+        "af_pastries_and_desserts_for_tea",
+        "af_pies_stroll_ready_food",
+        "af_time_for_tea",
+        "af_cakes_cakes"
+      ]
+    },
+    "af_drying_bagels_crackers_family": {
+      "count": 33,
+      "sample_names": [
+        "Сушки Аксай нан Ванильные 300 г",
+        "Сушки Аксай нан Чайные 300 г"
+      ],
+      "categories": [
+        "af_drying_bagels_crackers"
+      ]
+    },
+    "af_pastes_purees_family": {
+      "count": 24,
+      "sample_names": [
+        "Паста Цин-Каз томатная 525 г",
+        "Паста Airba Fresh томатная ст/б 500 г"
+      ],
+      "categories": [
+        "af_grocery_everything_at_hand",
+        "af_pastes_mashed_potatoes"
+      ]
+    },
+    "af_tea_family": {
+      "count": 168,
+      "sample_names": [
+        "Чай Champion Gold Kenya Sunset пакетированный черный 100 шт",
+        "Чай Принцесса Ява Каркадэ цветочный листовой 80 г"
+      ],
+      "categories": [
+        "af_tea_and_coffee_collection",
+        "af_puree_berry_fruit",
+        "af_tea"
+      ]
+    },
+    "af_frozen_fruits_and_berries_family": {
+      "count": 19,
+      "sample_names": [
+        "Черника Airba Fresh замороженная 400 г",
+        "Брусника Планета витаминов замороженная 250 г"
+      ],
+      "categories": [
+        "af_frozen_gifts_of_nature",
+        "af_fruits_berries"
+      ]
+    },
+    "af_jam_family": {
+      "count": 15,
+      "sample_names": [
+        "Джем Махеевъ черничный 300 г",
+        "Джем Махеевъ тропические фрукты 300 г"
+      ],
+      "categories": [
+        "af_jam"
+      ]
+    },
+    "af_marmalade_family": {
+      "count": 95,
+      "sample_names": [
+        "Мармелад Haribo жевательный goldbears 160 г",
+        "Мармелад Натуральный Белёвский Продукт в кокосовой обсыпке без добавления сахара 240 г"
+      ],
+      "categories": [
+        "af_marmelad",
+        "af_farm_fruit_snacks"
+      ]
+    },
+    "af_tomatoes_cucumbers_family": {
+      "count": 9,
+      "sample_names": [
+        "Помидоры Airba Fresh черри кг",
+        "Огурцы Рава кг"
+      ],
+      "categories": [
+        "af_tomatoes_cucumbers",
+        "af_product_for"
+      ]
+    },
+    "af_olive_oil_for_frying_family": {
+      "count": 18,
+      "sample_names": [
+        "Масло Pietro Coricelli оливковое pomace 1 л",
+        "Масло Pietro Coricelli оливковое pomace 500 мл"
+      ],
+      "categories": [
+        "af_olive_oil_for_frying"
+      ]
+    },
+    "af_fish_family": {
+      "count": 89,
+      "sample_names": [
+        "Семга Санта Бремор подкопченная 200 г",
+        "Филе сельди Русское море слабосоленое в масле к картошечке 400 г"
+      ],
+      "categories": [
+        "af_salty",
+        "af_the_fish_is_frozen",
+        "af_steaks",
+        "af_main_courses",
+        "af_product_for",
+        "af_appetizers_and_salads",
+        "af_dried_smoked"
+      ]
+    },
+    "af_sausage_products_family": {
+      "count": 174,
+      "sample_names": [
+        "Грудка индейки Бижан филе Фантазия кг",
+        "Бекон Ремит вяленый нарезка (со свининой) 55 г"
+      ],
+      "categories": [
+        "af_ham",
+        "af_sausages",
+        "af_national_delicacies",
+        "af_sausages_sausages_bindings",
+        "af_product_for",
+        "af_meat_snacks"
+      ]
+    },
+    "af_useful_little_things_family": {
+      "count": 14,
+      "sample_names": [
+        "Батарейка Duracell Basic 1.5V LR03/AAA 2 шт",
+        "Зубочистки Фрекен Бок бамбуковые 250 шт"
+      ],
+      "categories": [
+        "af_useful_little_things"
+      ]
+    },
+    "af_cocoa_hot_chocolate_family": {
+      "count": 14,
+      "sample_names": [
+        "Какао-порошок Рахат 500 г",
+        "Какао-порошок Dr.Bakers 25 г"
+      ],
+      "categories": [
+        "af_cocoa_hot_chocolate"
+      ]
+    },
+    "af_Instant_noodles_family": {
+      "count": 73,
+      "sample_names": [
+        "Лапша Nongshim Шин Рамен Light Non-Fried 97 г",
+        "Лапша Доширак Чан рамен с острой говядиной 120 г"
+      ],
+      "categories": [
+        "af_instant_noodles"
+      ]
+    },
+    "af_coffee_family": {
+      "count": 97,
+      "sample_names": [
+        "Кофе Airba Fresh Brazil Indonesia зерновой 500 г",
+        "Кофе Airba Fresh Brazil зерновой 500 г"
+      ],
+      "categories": [
+        "af_coffee",
+        "af_tea_and_coffee_collection"
+      ]
+    },
+    "af_frozen_vegetables_family": {
+      "count": 34,
+      "sample_names": [
+        "Смесь овощей Airba Fresh Мексиканская замороженная 400 г",
+        "Шпинат Airba Fresh резанный замороженный 400 г"
+      ],
+      "categories": [
+        "af_frozen_gifts_of_nature",
+        "af_vegetables"
+      ]
+    },
+    "af_cakes_pastries_desserts_family": {
+      "count": 52,
+      "sample_names": [
+        "Пирожное Kinder Delice бисквитное 39 г",
+        "Орешки Airba Fresh классические с вареной сгущенкой 300 г"
+      ],
+      "categories": [
+        "af_waffles",
+        "af_pies_stroll_ready_food",
+        "af_cupcakes_muffins",
+        "af_time_for_tea",
+        "af_cakes_cakes",
+        "af_cakes_and_pastries"
+      ]
+    },
+    "af_gum_family": {
+      "count": 40,
+      "sample_names": [
+        "Резинка жевательная Orbit White нежная мята 13.6 г",
+        "Резинка жевательная Orbit White классический 13.6 г"
+      ],
+      "categories": [
+        "af_chewing_gum"
+      ]
+    },
+    "af_dressing_refueling_family": {
+      "count": 15,
+      "sample_names": [
+        "Сок-концентрат De Nigris лимонный 200 мл",
+        "Соус-крем Pietro Coricelli бальзамический glaze 250 мл"
+      ],
+      "categories": [
+        "af_trains_gas_stations"
+      ]
+    },
+    "af_small_load_of_bread_family": {
+      "count": 72,
+      "sample_names": [
+        "Хлебцы Здорово! вафельные ржаные 70 г",
+        "Хлебцы Здорово! вафельные мультизлаковые 70 г"
+      ],
+      "categories": [
+        "af_bread_snacks"
+      ]
+    },
+    "af_waffles_family": {
+      "count": 62,
+      "sample_names": [
+        "Вафли Яшкино мягкие с вареной сгущенкой 120 г",
+        "Трубочки Яшкино вафельные со сгущенным молоком 190 г"
+      ],
+      "categories": [
+        "af_waffles"
+      ]
+    },
+    "af_flakes_family": {
+      "count": 62,
+      "sample_names": [
+        "Хлопья Ярмарка Геркулес овсяные 350 г",
+        "Мюсли Ого! запеченные с орехом 350 г"
+      ],
+      "categories": [
+        "af_morning_starts_with_airba_fresh",
+        "af_cereals"
+      ]
+    },
+    "af_for_baking_and_desserts_family": {
+      "count": 50,
+      "sample_names": [
+        "Пудра сахарная Dr.Bakers ваниль 80 г",
+        "Разрыхлитель теста Dr.Bakers с ароматом ванили 16 г"
+      ],
+      "categories": [
+        "af_gelatin",
+        "af_baking_and_dessert_ingredients"
+      ]
+    },
+    "af_fruits_family": {
+      "count": 36,
+      "sample_names": [
+        "Киви корзинка шт",
+        "Мандарины Марокко кисло-сладкие кг"
+      ],
+      "categories": [
+        "af_farm_vegetables_fruits",
+        "af_fruits_and_vegetables_from_the_farm",
+        "af_not_for_sale",
+        "af_exotic",
+        "af_product_for",
+        "af_fruit"
+      ]
+    },
+    "af_meat_and_poultry_family": {
+      "count": 160,
+      "sample_names": [
+        "Крылышки Алель Ульма цыпленка бройлерного барбекю замороженные кг",
+        "Филе Алель цыпленка бройлерного охлажденное подложка кг"
+      ],
+      "categories": [
+        "af_the_beef_chilled",
+        "af_mutton",
+        "af_duck_goose_quail_etc",
+        "af_meat_and_poultry",
+        "af_rabbit",
+        "af_farm_shop",
+        "af_farm_meat_products",
+        "af_pork",
+        "af_horsemeat",
+        "af_the_chicken_is_frozen",
+        "af_product_for",
+        "af_meat_shop_airba_fresh",
+        "af_the_beef_is_frozen",
+        "af_the_chicken_is_cooled",
+        "af_turkey"
+      ]
+    },
+    "af_drinking_yogurt_family": {
+      "count": 81,
+      "sample_names": [
+        "Йогурт Teos Актив вишня и гранат 1.8% 260 г",
+        "Биойогурт Dr.Galamilk из козьего молока 300 мл"
+      ],
+      "categories": [
+        "af_drink_yogurt",
+        "af_farm_dairy_products"
+      ]
+    },
+    "af_chocolate_family": {
+      "count": 106,
+      "sample_names": [
+        "Шоколад Рахат Rakhat 80% Cocoa 100 г",
+        "Шоколад Kinder Chocolate с молочной начинкой 4 шт 50 г"
+      ],
+      "categories": [
+        "af_chocolate_bars",
+        "af_chocolate_tile"
+      ]
+    },
+    "af_legumes_family": {
+      "count": 25,
+      "sample_names": [
+        "Нут Томка 700 г",
+        "Чечевица Airba Fresh 800 г"
+      ],
+      "categories": [
+        "af_buckwheat",
+        "af_rice",
+        "af_grocery_everything_at_hand",
+        "af_07e5_11ed_94e6_000c29c06bc6",
+        "af_legumes"
+      ]
+    },
+    "af_canned_fruits_family": {
+      "count": 12,
+      "sample_names": [
+        "Персики Lorado в сиропе 425 мл",
+        "Ананасы Lorado шайбы в сиропе 850 мл"
+      ],
+      "categories": [
+        "af_fruit_canned_food"
+      ]
+    },
+    "af_canned_meat_family": {
+      "count": 26,
+      "sample_names": [
+        "Говядина Улан тушеная первый сорт 325 г",
+        "Паштет Брестский Мясокомбинат Намазка с салями 150 г"
+      ],
+      "categories": [
+        "af_paste",
+        "af_meat"
+      ]
+    },
+    "af_cracker_straws_family": {
+      "count": 25,
+      "sample_names": [
+        "Палочки бисквитные Biscolata stix покрытые молочным шоколадом и воздушным рисом 32 г",
+        "Крекер Tuc сыр 100 г"
+      ],
+      "categories": [
+        "af_straw_crackers"
+      ]
+    },
+    "af_sauces_family": {
+      "count": 121,
+      "sample_names": [
+        "Соус Aroy-D Шрирача 230 г",
+        "Соус Barilla Арабьята для пасты 400 г"
+      ],
+      "categories": [
+        "af_sauces"
+      ]
+    },
+    "af_sugar_free_flour_products_family": {
+      "count": 19,
+      "sample_names": [
+        "Печенье Петродиет овсяное на фруктозе 340 г",
+        "Печенье Петродиет Баланс долголетия Овсяное со стевией 340 г"
+      ],
+      "categories": [
+        "af_pies_stroll",
+        "af_flour",
+        "af_cookies_bars_bread"
+      ]
+    },
+    "af_cleaning_equipment_family": {
+      "count": 58,
+      "sample_names": [
+        "Перчатки Фрекен Бок универсальные S 1 пара",
+        "Салфетки Фрекен Бок универсальные 3 шт"
+      ],
+      "categories": [
+        "af_garbage_bags",
+        "af_for_cleaning_the_house"
+      ]
+    },
+    "af_olive_oil_for_dressing_family": {
+      "count": 25,
+      "sample_names": [
+        "Масло Archo оливковое Extra Virgin ст/б 500 мл",
+        "Масло Pietro Coricelli оливковое extra virgin 500 мл"
+      ],
+      "categories": [
+        "af_olive_oil_for_dressing",
+        "af_olive_oil_for_frying"
+      ]
+    },
+    "af_sugar_sweeteners_family": {
+      "count": 22,
+      "sample_names": [
+        "Заменитель сахара Fit Parad №10 стики 100 шт",
+        "Сахар Milford тростниковый десертный 500 г"
+      ],
+      "categories": [
+        "af_sugar_sugar_substitutes",
+        "af_grocery_everything_at_hand",
+        "af_not_for_sale"
+      ]
+    },
+    "af_olives_capers_family": {
+      "count": 43,
+      "sample_names": [
+        "Оливки Gaea зеленые без косточки ст/б 315 мл (290 г)",
+        "Оливки ITLV зеленые без косточки 195 г"
+      ],
+      "categories": [
+        "af_olives"
+      ]
+    },
+    "af_canned_vegetables_family": {
+      "count": 73,
+      "sample_names": [
+        "Грибы Lorado опята маринованные 580 мл",
+        "Помидоры Italcarciofi вяленые в масле 720 мл"
+      ],
+      "categories": [
+        "af_canned_mushrooms",
+        "af_peas_corn_beans",
+        "af_vegetables_canned_food"
+      ]
+    },
+    "af_weighted_candies_family": {
+      "count": 36,
+      "sample_names": [
+        "Конфеты Snickers Minis шоколадные кг",
+        "Конфеты Milky Way Minis шоколадные кг"
+      ],
+      "categories": [
+        "af_candies_by_weight"
+      ]
+    },
+    "af_berries_family": {
+      "count": 9,
+      "sample_names": [
+        "Клубника Египет 300 г",
+        "Гранат Узбекистан кг"
+      ],
+      "categories": [
+        "af_berries"
+      ]
+    },
+    "af_sponges_for_home_family": {
+      "count": 24,
+      "sample_names": [
+        "Губка Toro для мытья посуды с углем 600604 5 шт",
+        "Губка Фрекен Бок Стильные цвета кухонная пористая в ассортименте 5 шт"
+      ],
+      "categories": [
+        "af_for_home_and_kitchen"
+      ]
+    },
+    "af_vinegar_family": {
+      "count": 12,
+      "sample_names": [
+        "Уксус Мирный яблочный 6% 250 мл",
+        "Уксус Барские продукты столовый 9% 350 мл"
+      ],
+      "categories": [
+        "af_vinegar"
+      ]
+    },
+    "af_lollipops_dragees_family": {
+      "count": 68,
+      "sample_names": [
+        "Драже Skittles жевательные в сахарной глазури Кисломикс 140 г",
+        "Леденец XyliPOP на палочке с ксилитом Клубника 6 г"
+      ],
+      "categories": [
+        "af_ledes_drage",
+        "af_confectionery",
+        "af_product_for"
+      ]
+    },
+    "af_dough_family": {
+      "count": 24,
+      "sample_names": [
+        "Тесто Алтын-Сапа слоеное 1 кг",
+        "Тесто Даяр для бешбармака замороженный 540 г"
+      ],
+      "categories": [
+        "af_dough",
+        "af_farm_meat_products"
+      ]
+    },
+    "af_honey_family": {
+      "count": 12,
+      "sample_names": [
+        "Мёд Airba Fresh горный натуральный 200 г",
+        "Мёд Airba Fresh акациевый натуральный 200 г"
+      ],
+      "categories": [
+        "af_honey",
+        "af_farm_honey",
+        "af_useful_pastes_and_spreads"
+      ]
+    },
+    "af_main_courses_family": {
+      "count": 34,
+      "sample_names": [
+        "Кацу Airba Fresh с паровым рисом 300 г",
+        "Котлеты Airba Fresh Пожарские с картофельным пюре 250 г"
+      ],
+      "categories": [
+        "af_hot_dishes_straight_from_the_kitchen",
+        "af_main_courses",
+        "af_product_for"
+      ]
+    },
+    "af_buns_muffins_family": {
+      "count": 52,
+      "sample_names": [
+        "Кекс Airba Fresh с шоколадом 340 г",
+        "Кекс Airba Fresh с изюмом 340 г"
+      ],
+      "categories": [
+        "af_cupcakes_and_muffins",
+        "af_pastries_and_desserts_for_tea",
+        "af_baursaks_and_donuts",
+        "af_puff_pastries_and_danish_pastries",
+        "af_buns_croissants_and_brioches",
+        "af_croissants"
+      ]
+    },
+    "af_toilet_paper_family": {
+      "count": 31,
+      "sample_names": [
+        "Бумага туалетная Карина Delicate Care белая двухслойная Зайчик 12 шт",
+        "Бумага туалетная Карина Белоснежка Лебеди 2 слоя 8 шт"
+      ],
+      "categories": [
+        "af_toilet_paper"
+      ]
+    },
+    "af_cereals_family": {
+      "count": 50,
+      "sample_names": [
+        "Булгур Airba Fresh 800 г",
+        "Киноа Eurasia Foods белая 400 г"
+      ],
+      "categories": [
+        "af_groups",
+        "af_grocery_everything_at_hand"
+      ]
+    },
+    "af_kefir_and_fermented_milk_products_family": {
+      "count": 86,
+      "sample_names": [
+        "Кефир Airba Fresh фермерский 1% 300 мл",
+        "Кефир Airba Fresh фермерский 1% 1 л"
+      ],
+      "categories": [
+        "af_national_drinks",
+        "af_farm_dairy_products",
+        "af_cheese_and_milk_symphony",
+        "af_kefir_and_sour_milk"
+      ]
+    },
+    "af_frozen_baked_goods_family": {
+      "count": 10,
+      "sample_names": [
+        "Мини-круассаны French Bakery Almaty классические 9 шт",
+        "Круассан Сегодня миндальный замороженный 170 г"
+      ],
+      "categories": [
+        "af_baking_is_frozen",
+        "af_buns_croissants_and_brioches"
+      ]
+    },
+    "af_dumplings_vareniki_family": {
+      "count": 35,
+      "sample_names": [
+        "Пельмени Мамины полуфабрикаты с говядиной замороженные 500  г",
+        "Вареники Airba Fresh с картофелем замороженные 600 г"
+      ],
+      "categories": [
+        "af_handmade_by_airba_fresh",
+        "af_farm_meat_products",
+        "af_dumplings_and_ravioli",
+        "af_dumplings_dumplings"
+      ]
+    },
+    "af_chips_family": {
+      "count": 120,
+      "sample_names": [
+        "Чипсы нори Sen Soy Premium Original из морской капусты 4.5 г",
+        "Чипсы Lay's соль 70 г"
+      ],
+      "categories": [
+        "af_crisps"
+      ]
+    },
+    "af_chebureks_boreks_samsa_family": {
+      "count": 14,
+      "sample_names": [
+        "Самса Мамины полуфабрикаты с сыром Моцарелла замороженная 500  г",
+        "Самса Мамины полуфабрикаты с рубленой курицей замороженная 500  г"
+      ],
+      "categories": [
+        "af_chebureks_boreks_samsa"
+      ]
+    },
+    "af_food_preparation_and_storage_family": {
+      "count": 23,
+      "sample_names": [
+        "Пергамент Фрекен Бок для выпечки 5 м",
+        "Пергамент Qualita для выпечки 6 м"
+      ],
+      "categories": [
+        "af_preparation_and_storage_of_food"
+      ]
+    },
+    "af_seasonings_family": {
+      "count": 97,
+      "sample_names": [
+        "Приправа Maggi Томаты, базилик, чеснок 20 г",
+        "Приправа Maggi на второе для сочной курицы с паприкой 34 г"
+      ],
+      "categories": [
+        "af_seasonings"
+      ]
+    },
+    "af_hummus_and_pates_family": {
+      "count": 13,
+      "sample_names": [
+        "Хумус Санта Бремор Самое время классический 200 г",
+        "Хумус Sababa рецепт из Иерусалима 300 г"
+      ],
+      "categories": [
+        "af_hummus"
+      ]
+    },
+    "af_soups_and_main_courses_family": {
+      "count": 42,
+      "sample_names": [
+        "Костный бульон говядина Casserole замороженный 400 г",
+        "Костный бульон индейка Casserole замороженный 400 г"
+      ],
+      "categories": [
+        "af_soups_and_second_dishes",
+        "af_soups_broths"
+      ]
+    },
+    "af_for_bathrooms_and_toilets_family": {
+      "count": 42,
+      "sample_names": [
+        "Средство чистящее Domestos белоснежный 1.25 л",
+        "Средство Туалетный Утенок Чистящее для унитаза \"Морской\", 500 мл"
+      ],
+      "categories": [
+        "af_for_kitchen",
+        "af_for_home",
+        "af_for_bathroom_and_toilets"
+      ]
+    },
+    "af_for_cats_family": {
+      "count": 84,
+      "sample_names": [
+        "Корм влажный Blitz для стерилизованных кошек Индейка и клюква 85 г",
+        "Корм сухой Purina One лосось и пшеница для стерилизованных кошек 1.5 кг"
+      ],
+      "categories": [
+        "af_stern_cats"
+      ]
+    },
+    "af_cream_and_milk_ice_cream_family": {
+      "count": 89,
+      "sample_names": [
+        "Мороженое Золотой стандарт cливочное сэндвич 65 г",
+        "Мороженое Золотой стандарт сливочное Брикет на вафлях 80 г"
+      ],
+      "categories": [
+        "af_cream_and_milk_ice_cream",
+        "af_product_for"
+      ]
+    },
+    "af_powders_and_gels_family": {
+      "count": 58,
+      "sample_names": [
+        "Гель Perwoll для стирки темного белья 1 л",
+        "Порошок ABC стиральный автомат Горная свежесть для белого белья 2.5 кг"
+      ],
+      "categories": [
+        "af_powers_and_gels",
+        "af_bellew_care"
+      ]
+    },
+    "af_nosh_family": {
+      "count": 38,
+      "sample_names": [
+        "Попкорн Happy Corn для приготовления в СВЧ печи с солью 100 г",
+        "Шарики сырные Dziugas из твердого сыра сушеные 40% 40 г"
+      ],
+      "categories": [
+        "af_snacks"
+      ]
+    },
+    "af_wet_wipes_family": {
+      "count": 25,
+      "sample_names": [
+        "Салфетки Bingo влажные универсальные Белое мыло 96 шт",
+        "Салфетки Bingo влажные универсальные Лаванда 96 шт"
+      ],
+      "categories": [
+        "af_wet_wipes",
+        "af_stain_ups_and_bleach"
+      ]
+    },
+    "af_for_kitchen_family": {
+      "count": 58,
+      "sample_names": [
+        "Средство BioMio Bio-Care для мытья посуды без запаха 450 мл",
+        "Средство Synergetic для мытья посуды, детских игрушек Алоэ 500 мл"
+      ],
+      "categories": [
+        "af_for_surfaces",
+        "af_for_kitchen",
+        "af_07e5_11ed_94e6_000c29c06bc6"
+      ]
+    },
+    "af_soap_family": {
+      "count": 59,
+      "sample_names": [
+        "Мыло жидкое Aura антибактериальное Ромашка 300 мл",
+        "Крем-мыло Dove жидкое для рук Глубокое питание 250 мл"
+      ],
+      "categories": [
+        "af_soap"
+      ]
+    },
+    "af_beer_and_beer_drinks_family": {
+      "count": 121,
+      "sample_names": [
+        "Пиво Zatecky Gus 4.6% ж/б 900 мл",
+        "Пиво Guinness Draught безалкогольное 0.0% ж/б 440 мл"
+      ],
+      "categories": [
+        "af_dark_filtered",
+        "af_beer_drinks",
+        "af_light_filtered",
+        "af_light_not_filtered",
+        "af_nonalcoholic_beer"
+      ]
+    },
+    "af_wine_family": {
+      "count": 120,
+      "sample_names": [
+        "Вино игристое Martini Prosecco 11.5% ст/б 750 мл",
+        "Вино Monte Rosso красное полусладкое 9.5% 750 мл"
+      ],
+      "categories": [
+        "af_low_alcohol",
+        "af_non_alcoholic_wine",
+        "af_red_wine",
+        "af_white_wine",
+        "af_pink",
+        "af_wine_sparkling_and_fruit"
+      ]
+    },
+    "af_lozenge_family": {
+      "count": 17,
+      "sample_names": [
+        "Пастила Натуральный Белёвский Продукт традиционная домашняя диетическая яблоко 200 г",
+        "Пастила Натуральный Белёвский Продукт фруктовая без сахара 3+ 700 г"
+      ],
+      "categories": [
+        "af_farm_fruit_snacks",
+        "af_paste_chewing",
+        "af_confectionery"
+      ]
+    },
+    "af_cider_family": {
+      "count": 15,
+      "sample_names": [
+        "Сидр Chester’s Pear Original 5% ст/б 450 мл",
+        "Сидр Chester’s Cherry Original 5% ст/б 450 мл"
+      ],
+      "categories": [
+        "af_beer"
+      ]
+    },
+    "af_confiture_family": {
+      "count": 10,
+      "sample_names": [
+        "Варенье Ложка Здоровья Вишневое без сахара 200 г",
+        "Варенье Ложка Здоровья Клубничное без сахара 200 г"
+      ],
+      "categories": [
+        "af_jam_honey"
+      ]
+    },
+    "af_balms_conditioners_masks_family": {
+      "count": 7,
+      "sample_names": [
+        "Бальзам-ополаскиватель Pro Series для гладкости волос на целый день Гладкие и Шелковистые 500 мл",
+        "Кондиционер для волос Kerasys восстанавливающий Repairing 400 мл"
+      ],
+      "categories": [
+        "af_balms_and_conditioners"
+      ]
+    },
+    "af_breakfast_family": {
+      "count": 31,
+      "sample_names": [
+        "Сырники Airba Fresh ванильные замороженные 480 г",
+        "Сырники Syrniki классические без глютена замороженные 600 г"
+      ],
+      "categories": [
+        "af_morning_starts_with_airba_fresh",
+        "af_breakfast_1"
+      ]
+    },
+    "af_shampoos_family": {
+      "count": 26,
+      "sample_names": [
+        "Шампунь Wella Pro Series для гладкости волос на целый день Гладкие и шелковистые 500 мл",
+        "Шампунь Wella Pro Series для объема на весь день Объем на долго 500 мл"
+      ],
+      "categories": [
+        "af_new_shampoos",
+        "af_balms_and_conditioners"
+      ]
+    },
+    "af_caviar_caviar_snacks_family": {
+      "count": 24,
+      "sample_names": [
+        "Икра лососевая АС Золото Востока зернистая ст/б 100 г",
+        "Икра лососевая АС Золото Востока зернистая ст/б 200 г"
+      ],
+      "categories": [
+        "af_product_for",
+        "af_caviar_snacks"
+      ]
+    },
+    "af_crackers_family": {
+      "count": 27,
+      "sample_names": [
+        "Сухарики Натуральный Белёвский Продукт яблочные диетические 250 г",
+        "Сухарики Кириешки ржаные со вкусом ветчины и сыра 40 г"
+      ],
+      "categories": [
+        "af_crackers"
+      ]
+    },
+    "af_washing_capsules_family": {
+      "count": 6,
+      "sample_names": [
+        "Капсулы Ouaini для стирки Зима 30 шт",
+        "Капсулы Ariel Color 3 в 1 для стирки автомат 60 шт"
+      ],
+      "categories": [
+        "af_capsules_for_washing"
+      ]
+    },
+    "af_gels_shower_mousses_family": {
+      "count": 21,
+      "sample_names": [
+        "Гель Dove для душа Глубокое питание и увлажнение 250 мл",
+        "Шампунь - гель для душа Hobby Men Arctic 2 в 1 400 мл"
+      ],
+      "categories": [
+        "af_shower_gels_mousses"
+      ]
+    },
+    "af_child_care_family": {
+      "count": 42,
+      "sample_names": [
+        "Гель Ушастый нянь для стирки детского белья 1.2 л",
+        "Мыло Ушастый нянь жидкое детское с оливковым маслом и экстрактом алоэ вера 300 мл"
+      ],
+      "categories": [
+        "af_toothbrushes_and_accessories",
+        "af_house_care_and_accessories",
+        "af_hygiene_for_childrens",
+        "af_diapers",
+        "af_bellew_care"
+      ]
+    },
+    "af_made_from_poultry_and_rabbit_family": {
+      "count": 14,
+      "sample_names": [
+        "Наггетсы Demet из филе грудки замороженные 1.5 кг",
+        "Наггетсы Il-Tov из рубленного белого мяса замороженные 300 г"
+      ],
+      "categories": [
+        "af_strips_nuggets_and_chicken_popcorn",
+        "af_fast_and_tasty",
+        "af_zrazy_and_schnitzels"
+      ]
+    },
+    "af_manti_khinkali_family": {
+      "count": 11,
+      "sample_names": [
+        "Манты Мамины полуфабрикаты с рубленой говядиной и тыквой замороженные 700  г",
+        "Манты Baron с мясом и луком замороженные 750 г"
+      ],
+      "categories": [
+        "af_handmade_by_airba_fresh",
+        "af_mantoux_khinkali"
+      ]
+    },
+    "af_from_meat_and_chicken_family": {
+      "count": 26,
+      "sample_names": [
+        "Котлеты Досыта на ПП из куриной грудки с морковью и сыром в овсяной панировке 800 г",
+        "Котлеты Мамины полуфабрикаты куриные замороженные 500  г"
+      ],
+      "categories": [
+        "af_fast_and_tasty",
+        "af_cutlets_and_meatballs",
+        "af_product_for",
+        "af_meatballs_and_meatballs",
+        "af_the_beef_is_frozen"
+      ]
+    },
+    "af_curd_cheese_family": {
+      "count": 41,
+      "sample_names": [
+        "Сырок Свитлогорье Три кота творожный глазированный с ванилью 16% 6 штх30 г",
+        "Сырок Савушкин творожный глазированный с вареным сгущённым молоком и ванилью 20% 40 г"
+      ],
+      "categories": [
+        "af_curd_curds"
+      ]
+    },
+    "af_paper_napkins_and_handkerchiefs_family": {
+      "count": 26,
+      "sample_names": [
+        "Салфетки Карина вытяжные двухслойные 225 шт",
+        "Салфетки Zewa Kids косметические 3 слоя 60 шт"
+      ],
+      "categories": [
+        "af_napkins_and_paper_scarves"
+      ]
+    },
+    "af_cotton_pads_and_buds_family": {
+      "count": 11,
+      "sample_names": [
+        "Диски ватные Aura Classic 120 шт",
+        "Палочки Bella ватные 160 шт"
+      ],
+      "categories": [
+        "af_cotton_pads_and_sticks"
+      ]
+    },
+    "af_protein_bars_and_cookies_family": {
+      "count": 55,
+      "sample_names": [
+        "Батончик Nut&Go Protein миндальный с карамелью и морской солью 40 г",
+        "Пирожное FitnesShock протеиновое глазированное Брауни Кокосовый пирог 50 г"
+      ],
+      "categories": [
+        "af_protein_bars"
+      ]
+    },
+    "af_stain_removers_and_bleaches_family": {
+      "count": 15,
+      "sample_names": [
+        "Пятновыводитель Chirton oxygen кислородный отбеливатель 500 г",
+        "Ловушки Dr.Beckmann для цвета и грязи одноразовые 12 шт"
+      ],
+      "categories": [
+        "af_stain_ups_and_bleach"
+      ]
+    },
+    "af_for_shoes_and_accessories_family": {
+      "count": 3,
+      "sample_names": [
+        "Губка Silver придающая блеск, чёрный 1 шт",
+        "Губка Silver придающая блеск, бесцветный 1 шт"
+      ],
+      "categories": [
+        "af_for_shoes_and_accessories"
+      ]
+    },
+    "af_desserts_and_puddings_family": {
+      "count": 58,
+      "sample_names": [
+        "Паста творожная Савушкин десертная Клубника 3.5% 120 г",
+        "Паста творожная Савушкин черника 3.5% 120 г"
+      ],
+      "categories": [
+        "af_jogurt_is_thick",
+        "af_farm_dairy_products",
+        "af_national_desserts",
+        "af_desserts_puddings_jelly"
+      ]
+    },
+    "af_flour_family": {
+      "count": 29,
+      "sample_names": [
+        "Мука Цесна высший сорт 1 кг",
+        "Мука Aroy-D рисовая клейкая 400 г"
+      ],
+      "categories": [
+        "af_flour_for_baking"
+      ]
+    },
+    "af_salty_pies_family": {
+      "count": 3,
+      "sample_names": [
+        "Хычины Family Cook замороженные 500 г",
+        "Пирог Airba Fresh с говядиной и тыквой 400 г"
+      ],
+      "categories": [
+        "af_baked_goods_with_filling",
+        "af_unsweetened_pies"
+      ]
+    },
+    "af_pads_tampons_family": {
+      "count": 54,
+      "sample_names": [
+        "Тампоны Kotex Normal 16 шт",
+        "Тампоны Kotex Super 16 шт"
+      ],
+      "categories": [
+        "af_pads_and_tampons"
+      ]
+    },
+    "af_chocolate_candies_family": {
+      "count": 22,
+      "sample_names": [
+        "Конфеты Конфетки-Бараночки Чернослив в черном шоколаде 250 г",
+        "Конфеты Конфетки-Бараночки Финики в черном шоколаде 250 г"
+      ],
+      "categories": [
+        "af_festive_sweets",
+        "af_chocolate_confectionery",
+        "af_chocolate_sweets"
+      ]
+    },
+    "af_toothpaste_family": {
+      "count": 39,
+      "sample_names": [
+        "Паста зубная Biomed White complex 100 г",
+        "Паста зубная Biorepair Отбеливающая 75 мл"
+      ],
+      "categories": [
+        "af_new_toothpaste"
+      ]
+    },
+    "af_salt_family": {
+      "count": 23,
+      "sample_names": [
+        "Соль Atlantika морская мелкая 1 кг",
+        "Соль Эстетика вкуса Адыгейская 200 г"
+      ],
+      "categories": [
+        "af_salt"
+      ]
+    },
+    "af_conditioners_and_rinses_family": {
+      "count": 35,
+      "sample_names": [
+        "Кондиционер Tesori d'Oriente для белья Византия Черная роза и лабданум 760 мл",
+        "Кондиционер Tesori d'Oriente для белья Аюрведа масло амлы и пачули 760 мл"
+      ],
+      "categories": [
+        "af_supervisor_air_conditioners"
+      ]
+    },
+    "af_all_for_bbq_family": {
+      "count": 11,
+      "sample_names": [
+        "Колбаски Pinar Mangal Keyfi сырые из индейки для барбекю 300 г",
+        "Сосиски Досыта на ПП из филе индейки с сыром 800 г"
+      ],
+      "categories": [
+        "af_fast_and_tasty",
+        "af_everything_for_bbq_and_kebabs",
+        "af_a_picnic_without_the_hassle"
+      ]
+    },
+    "af_milk_family": {
+      "count": 93,
+      "sample_names": [
+        "Сливки Airba Fresh питьевые 45% 300 г",
+        "Молоко Dr.Galamilk козье 500 мл"
+      ],
+      "categories": [
+        "af_milk",
+        "af_cream",
+        "af_farm_dairy_products",
+        "af_cheese_and_milk_symphony"
+      ]
+    },
+    "af_childrens_drinks_family": {
+      "count": 22,
+      "sample_names": [
+        "Вода Samal питьевая детская негазированная 6 л",
+        "Вода Samal питьевая детская негазированная 250 мл"
+      ],
+      "categories": [
+        "af_baby_drinks"
+      ]
+    },
+    "af_cat_treats_family": {
+      "count": 6,
+      "sample_names": [
+        "Лакомство Dreamies для кошек микс с говядиной и сыром 60 г",
+        "Лакомство Dreamies для кошек с курицей 140 г"
+      ],
+      "categories": [
+        "af_treats_for_cats"
+      ]
+    },
+    "af_shaving_and_depilatory_products_family": {
+      "count": 12,
+      "sample_names": [
+        "Бритва Gillette 2 одноразовые 10 шт",
+        "Набор мужской Gillette с бритвой Gillette Proglide + сменная кассета и с чехлом для хранения бритвы"
+      ],
+      "categories": [
+        "af_shaving_and_depilation_products"
+      ]
+    },
+    "af_fillers_family": {
+      "count": 13,
+      "sample_names": [
+        "Наполнитель Си Си Кэт для кошачьего туалета комкующийся Оригинальный 5.3 л",
+        "Наполнитель Happy Cat Plus для кошачьего туалета Гигиенический силикагелевый нейтральный 3.8 л"
+      ],
+      "categories": [
+        "af_fillers_cats"
+      ]
+    },
+    "af_mouth_rinse_family": {
+      "count": 14,
+      "sample_names": [
+        "Ополаскиватель для полости рта Listerine Свежая мята 250 мл",
+        "Ополаскиватель для полости рта Colgate Plax антибактериальный Свежесть чая 500 мл"
+      ],
+      "categories": [
+        "af_rinsers"
+      ]
+    },
+    "af_for_dogs_family": {
+      "count": 11,
+      "sample_names": [
+        "Корм сухой Chappi с говядиной по-домашнему для собак 600 г",
+        "Корм Purina One мини влажный для активных собак с уткой пастой и фасолью 85 г"
+      ],
+      "categories": [
+        "af_stern"
+      ]
+    },
+    "af_burgers_hotdogs_family": {
+      "count": 5,
+      "sample_names": [
+        "Котлета KazBeef из мраморной говядины для бургера замороженная 650 г",
+        "Котлеты Boszhan говяжьи для бургеров замороженные в/у 5 шт 600 г"
+      ],
+      "categories": [
+        "af_burgers_and_hot_dogs",
+        "af_from_fish"
+      ]
+    },
+    "af_breakfast_cereals_family": {
+      "count": 29,
+      "sample_names": [
+        "Завтрак Хрутка подушечки с шоколадной начинкой 250 г",
+        "Завтрак Любятово хлопья кукурузные 600 г"
+      ],
+      "categories": [
+        "af_dry_breakfast",
+        "af_cereals"
+      ]
+    },
+    "af_butter_ghee_family": {
+      "count": 64,
+      "sample_names": [
+        "Масло гхи Sattva топленое 900 г",
+        "Масло гхи Sattva топленое 500 г"
+      ],
+      "categories": [
+        "af_cheese_and_milk_symphony",
+        "af_butter_ghee",
+        "af_farm_dairy_products"
+      ]
+    },
+    "af_for_cleaning_pipes_family": {
+      "count": 9,
+      "sample_names": [
+        "Средство Unicum для устранения засоров Turbo 70 г",
+        "Гель Chirton для прочистки сливных труб 500 мл"
+      ],
+      "categories": [
+        "af_for_cleaning_pipes"
+      ]
+    },
+    "af_mayonnaise_horseradish_mustard_family": {
+      "count": 33,
+      "sample_names": [
+        "Горчица 3 желания Заправская 70 г",
+        "Горчица Probios цельнозерновая A' L'Ancienne 200 г"
+      ],
+      "categories": [
+        "af_mayonnaise_horseradish_mustard"
+      ]
+    },
+    "af_seafood_appetizers_family": {
+      "count": 22,
+      "sample_names": [
+        "Паста Санта Бремор Антарктик-Криль классический 150 г",
+        "Салат Чука Санта Бремор из морских водорослей с ореховым соусом 150 г"
+      ],
+      "categories": [
+        "af_seafood_appetizers"
+      ]
+    },
+    "af_superfoods_family": {
+      "count": 15,
+      "sample_names": [
+        "Кунжут Приправыч черный 20 г",
+        "Семена Чиа Omg 250 г"
+      ],
+      "categories": [
+        "af_superfoods"
+      ]
+    },
+    "af_for_surfaces_family": {
+      "count": 18,
+      "sample_names": [
+        "Жидкость Mr.Proper моющая для уборки Универсал Океанская свежесть 500 мл",
+        "Паста чистящая Brandfree для уборки Пятновыводитель для твёрдых поверхностей 500 г"
+      ],
+      "categories": [
+        "af_for_surfaces"
+      ]
+    },
+    "af_fiber_and_bran_family": {
+      "count": 12,
+      "sample_names": [
+        "Отруби DiaDar хрустящие пшеничные 200 г",
+        "Отруби DiaDar хрустящие овсяные 200 г"
+      ],
+      "categories": [
+        "af_cellulose"
+      ]
+    },
+    "af_clams_snails_mussels_family": {
+      "count": 2,
+      "sample_names": [
+        "Моллюски Kingfisher Вонголе в раковине варёно-мороженые 500 г",
+        "Мидии Лунское Море Премиум в масле с копченой паприкой 200 г"
+      ],
+      "categories": [
+        "af_seafood"
+      ]
+    },
+    "af_foam_and_bath_salt_family": {
+      "count": 6,
+      "sample_names": [
+        "Шар Cafe Mimi бурлящий для ванны Лаванда & Персик 120 г",
+        "Соль-пена Народные рецепты для ванн тонизирующая травяная 200 г"
+      ],
+      "categories": [
+        "af_bath_foam_and_salt"
+      ]
+    },
+    "af_for_a_picnic_family": {
+      "count": 9,
+      "sample_names": [
+        "Стакан Pulpstyle одноразовый бумажный 250 мл",
+        "Вилка Pulpstyle одноразовая деревянная 16 см 6 шт"
+      ],
+      "categories": [
+        "af_for_a_picnic"
+      ]
+    },
+    "af_vegetable_oils_family": {
+      "count": 7,
+      "sample_names": [
+        "Масло King Rice Bran Oil рисовых отрубей 500 мл",
+        "Масло Aroy-D кокосовое extra virgin 180 мл"
+      ],
+      "categories": [
+        "af_vegetable_oils"
+      ]
+    },
+    "af_ketchup_family": {
+      "count": 38,
+      "sample_names": [
+        "Кетчуп Hellmann's 460 г",
+        "Кетчуп 3 желания Барбекю 250 г"
+      ],
+      "categories": [
+        "af_ketchup"
+      ]
+    },
+    "af_intimate_hygiene_family": {
+      "count": 3,
+      "sample_names": [
+        "Гель Evo Intimate для интимной гигиены Здоровая микрофлора с актив-комплексом лактулин 250 мл",
+        "Интим-гель Organic Beauty Белая лилия и олива 500 мл"
+      ],
+      "categories": [
+        "af_intimate_hygiene"
+      ]
+    },
+    "af_canned_fish_family": {
+      "count": 61,
+      "sample_names": [
+        "Риет Меридиан лососевый с мягким творогом 100 г",
+        "Риет Штурвал из тунца с грибами и жареным луком 115 г"
+      ],
+      "categories": [
+        "af_product_for",
+        "af_vegetables_canned_food",
+        "af_fish"
+      ]
+    },
+    "af_greenery_family": {
+      "count": 28,
+      "sample_names": [
+        "Щавель 100 г",
+        "Микрозелень Microgreens мицуна 1 шт"
+      ],
+      "categories": [
+        "af_salad_mixture",
+        "af_radish_radishes_celery",
+        "af_farm_vegetables_fruits",
+        "af_greenery"
+      ]
+    },
+    "af_masks_scrubs_patches_family": {
+      "count": 8,
+      "sample_names": [
+        "Маска тканевая Farmstay real Aloe Vera essence 1 шт",
+        "Маска тканевая Farmstay Charcoal 1 шт"
+      ],
+      "categories": [
+        "af_masks_scrubs"
+      ]
+    },
+    "af_porridge_family": {
+      "count": 36,
+      "sample_names": [
+        "Каша Эстетика Вкуса овсяная на молоке 35 г",
+        "Каша Эстетика Вкуса овсяная малина со сливками 35 г"
+      ],
+      "categories": [
+        "af_porridge"
+      ]
+    },
+    "af_condensed_milk_and_cocktails_family": {
+      "count": 38,
+      "sample_names": [
+        "Коктейль Умут и Ко Riki молочный Клубника 250 г",
+        "Молоко сгущенное Рогачев цельное 8.5% 270 г"
+      ],
+      "categories": [
+        "af_milk_condensed_and_cocktails",
+        "af_farm_dairy_products"
+      ]
+    },
+    "af_mixes_for_baking_and_desserts_family": {
+      "count": 1,
+      "sample_names": [
+        "Желе Приправыч лимонное 100 г"
+      ],
+      "categories": [
+        "af_baking_and_dessert_mixtures"
+      ]
+    },
+    "af_useful_family": {
+      "count": 5,
+      "sample_names": [
+        "Кисель Fit Effectum Черника витаминизированный саше 30 г",
+        "Кисель Fit Effectum Клюква витаминизированный саше 30 г"
+      ],
+      "categories": [
+        "af_useful"
+      ]
+    },
+    "af_chicory_vegetable_drinks_family": {
+      "count": 14,
+      "sample_names": [
+        "Цикорий Доброе утро Капучино натуральный растворимый 80 г",
+        "Иван-чай Floris с ромашкой, корицей и цедрой апельсина 25 пакетиков"
+      ],
+      "categories": [
+        "af_chicory_vegetable_drinks"
+      ]
+    },
+    "af_vegetable_mixtures_family": {
+      "count": 13,
+      "sample_names": [
+        "Смесь овощная Планета витаминов Пампинаш замороженная 350 г",
+        "Смесь овощная Bonduelle Рататуй 400 г"
+      ],
+      "categories": [
+        "af_mixtures_mashed_potatoes"
+      ]
+    },
+    "af_syrups_toppings_family": {
+      "count": 15,
+      "sample_names": [
+        "Сироп Barbados шоколад 250 мл",
+        "Сироп Barbados Манго-маракуйя для приготовления лимонада 1 л"
+      ],
+      "categories": [
+        "af_syrups_and_toppings"
+      ]
+    },
+    "af_drinking_with_additives_family": {
+      "count": 8,
+      "sample_names": [
+        "Вода A'su питьевая негазированная Мята 1 л",
+        "Вода A'su питьевая негазированная Лимон 500 мл"
+      ],
+      "categories": [
+        "af_sokom_containing_drinks",
+        "af_drinking_with_additives"
+      ]
+    },
+    "af_caramel_toffee_bars_family": {
+      "count": 24,
+      "sample_names": [
+        "Конфеты Рахат молочно-вафельные кг",
+        "Конфеты Крокант кг"
+      ],
+      "categories": [
+        "af_sweets"
+      ]
+    },
+    "af_buckwheat_family": {
+      "count": 23,
+      "sample_names": [
+        "Крупа Мистраль гречневая зеленая 450 г",
+        "Гречка TopLife зеленая 300 г"
+      ],
+      "categories": [
+        "af_buckwheat",
+        "af_grocery_everything_at_hand"
+      ]
+    },
+    "af_creams_lotions_oils_family": {
+      "count": 12,
+      "sample_names": [
+        "Крем Synergetic парфюмированный для рук и тела Черный перец 380 мл",
+        "Крем Hobby для рук и тела с глицерином 250 мл"
+      ],
+      "categories": [
+        "af_creams_lotions"
+      ]
+    },
+    "af_hair_styling_family": {
+      "count": 4,
+      "sample_names": [
+        "Набор Cafe Mimi для волос и тела Magic Flowers 1 шт",
+        "Лак Прелесть Professional для волос Ultra Power экстремальная фиксация 300 мл"
+      ],
+      "categories": [
+        "af_new_shampoos",
+        "af_balms_and_conditioners",
+        "af_makeup",
+        "af_creams_lotions",
+        "af_styling_products"
+      ]
+    },
+    "af_cookies_candy_bars_crispbreads_family": {
+      "count": 24,
+      "sample_names": [
+        "Печенье Fleur Alpine Organic детское овсяное с 9 мес 120 г",
+        "Палочки Fleur Alpine детские мультизлаковые с 3 лет 100 г"
+      ],
+      "categories": [
+        "af_cookies_bars_bread"
+      ]
+    },
+    "af_baby_cereal_family": {
+      "count": 13,
+      "sample_names": [
+        "Каша Fleur Alpine Organic гречневая безмолочная для детей 175 г",
+        "Каша Nestle молочная мультизлаковая с кусочками земляники садовой и бананом с 8 мес 200 г"
+      ],
+      "categories": [
+        "af_baby_porridge"
+      ]
+    },
+    "af_makeup_remover_family": {
+      "count": 4,
+      "sample_names": [
+        "Средство для удаления макияжа с глаз Nivea Двойной эффект с экстрактом василька, 125 мл",
+        "Вода мицеллярная Nivea MicellAIR Дыхание кожи для лица, для сухой и чувствительной кожи 400 мл"
+      ],
+      "categories": [
+        "af_make_up_removal"
+      ]
+    },
+    "af_vegetable_puree_family": {
+      "count": 13,
+      "sample_names": [
+        "Пюре Fleur Alpine Organic овощи с индейкой и цельными злаками с 8 мес 100 г",
+        "Пюре ФрутоНяня из цветной капусты кукурузы и моркови «овощной салатик» для питания детей раннего воз"
+      ],
+      "categories": [
+        "af_vegetable_puree"
+      ]
+    },
+    "af_paper_towels_family": {
+      "count": 14,
+      "sample_names": [
+        "Полотенце Familia Comfort Jumbo бумажное двухслойное 1 шт",
+        "Полотенца Selpak бумажные 3 слоя 2 шт"
+      ],
+      "categories": [
+        "af_paper_towels"
+      ]
+    },
+    "af_toothbrushes_and_accessories_family": {
+      "count": 29,
+      "sample_names": [
+        "Щетка зубная Splat Professional Ultra White мягкая 1 шт",
+        "Щетка зубная Splat Professional Whitening жесткая 1 шт"
+      ],
+      "categories": [
+        "af_toothbrushes_and_accessories"
+      ]
+    },
+    "af_air_freshener_family": {
+      "count": 11,
+      "sample_names": [
+        "Освежитель воздуха Glade Automatic Свежесть белья сменный баллон 269 мл",
+        "Освежитель воздуха Symphony Лаванда и грейпфрут 300 мл"
+      ],
+      "categories": [
+        "af_air_fresheners"
+      ]
+    },
+    "af_deodorant": {
+      "count": 11,
+      "sample_names": [
+        "Дезодорант-спрей Tesori d’Oriente Белый мускус 150 мл",
+        "Дезодорант Old Spice Rockstar твёрдый 50 мл"
+      ],
+      "categories": [
+        "af_deodorants_and_antiperspirants"
+      ]
+    },
+    "af_rice_family": {
+      "count": 42,
+      "sample_names": [
+        "Смесь Bravolli из 4 видов риса 350 г",
+        "Рис Arivera нешлифованнный Органик 400 г"
+      ],
+      "categories": [
+        "af_grocery_everything_at_hand",
+        "af_rice"
+      ]
+    },
+    "af_fruit_puree_family": {
+      "count": 55,
+      "sample_names": [
+        "Пюре Сады Придонья яблоко-персик 120 г",
+        "Пюре Сады Придонья яблочное 120 г"
+      ],
+      "categories": [
+        "af_fruit_puree"
+      ]
+    },
+    "af_dog_treats_family": {
+      "count": 2,
+      "sample_names": [
+        "Лакомство Titbit для собак маленьких пород профилактическое Зубная щетка с мясом индейки 13 г",
+        "Лакомства Titbit палочки жевательные с говядиной S 1 шт"
+      ],
+      "categories": [
+        "af_treats_for_dogs"
+      ]
+    },
+    "af_national_pasta_family": {
+      "count": 19,
+      "sample_names": [
+        "Лапша Митон для супа 500 г",
+        "Лапша Митон для супа 1 кг"
+      ],
+      "categories": [
+        "af_national_pasta"
+      ]
+    },
+    "af_for_glass_and_mirrors_family": {
+      "count": 7,
+      "sample_names": [
+        "Спрей Qasper для стекол универсальный Горная свежесть 450 мл",
+        "Средство Mr.Muscle Профессионал Утренняя роса для мытья стекол, спрей 530 мл"
+      ],
+      "categories": [
+        "af_for_glasses_and_mirrors"
+      ]
+    },
+    "af_sunflower_oil_family": {
+      "count": 21,
+      "sample_names": [
+        "Масло Олейна подсолнечное 1 л",
+        "Масло Маслозавод №1 подсолнечное рафинированное 2 л"
+      ],
+      "categories": [
+        "af_sunflower_oil"
+      ]
+    },
+    "af_sour_cream_family": {
+      "count": 44,
+      "sample_names": [
+        "Сметана President 20% 400 г",
+        "Сметана Умут и Ко 20% 500 г"
+      ],
+      "categories": [
+        "af_sour_cream",
+        "af_cheese_and_milk_symphony",
+        "af_farm_dairy_products"
+      ]
+    },
+    "af_meat_without_pork_family": {
+      "count": 1,
+      "sample_names": [
+        "Кебаб KazBeef из мраморной говядины охлажденный 330 г"
+      ],
+      "categories": [
+        "af_the_beef_chilled"
+      ]
+    },
+    "af_meat_puree_family": {
+      "count": 8,
+      "sample_names": [
+        "Пюре ФрутоНяня из говядины с гречкой и морковью 100 г",
+        "Пюре ФрутоНяня из говядины с овощами 100 г"
+      ],
+      "categories": [
+        "af_meat_puree"
+      ]
+    },
+    "af_wellness_and_relaxation_family": {
+      "count": 1,
+      "sample_names": [
+        "Диффузор Tesori d’Oriente ароматический с палочками Аюрведа 1 шт"
+      ],
+      "categories": [
+        "af_velnes_and_relaxation"
+      ]
+    },
+    "af_creams_and_serums_family": {
+      "count": 1,
+      "sample_names": [
+        "Крем Evo для лица с мочевиной 5% для всех типов кожи с признаками сухости 46 мл"
+      ],
+      "categories": [
+        "af_creams_and_serums"
+      ]
+    },
+    "af_for_the_holiday_family": {
+      "count": 1,
+      "sample_names": [
+        "Свечи Подарок для торта Золото Серебро 6 шт"
+      ],
+      "categories": [
+        "af_for_the_holiday"
+      ]
+    }
+  },
+  "all_categories": [
+    "af_07e5_11ed_94e6_000c29c06bc6",
+    "af_a_picnic_without_the_hassle",
+    "af_a_piece_of_italy",
+    "af_a_storehouse_of_strength_and_health",
+    "af_air_fresheners",
+    "af_antiseptic",
+    "af_aperitifs",
+    "af_appetizers_and_salads",
+    "af_asian",
+    "af_baby_drinks",
+    "af_baby_porridge",
+    "af_baked_goods_with_filling",
+    "af_baking_and_dessert_ingredients",
+    "af_baking_and_dessert_mixtures",
+    "af_baking_is_frozen",
+    "af_balms_and_conditioners",
+    "af_bath_foam_and_salt",
+    "af_bats_with_power",
+    "af_baursaks_and_donuts",
+    "af_beefsteaks",
+    "af_beer",
+    "af_beer_drinks",
+    "af_bellew_care",
+    "af_berries",
+    "af_biscuit",
+    "af_biscuits_rolls",
+    "af_blanks_cuts",
+    "af_bread_from_airbafresh",
+    "af_bread_snacks",
+    "af_breakfast_1",
+    "af_buckwheat",
+    "af_buns_croissants_and_brioches",
+    "af_burgers_and_hot_dogs",
+    "af_butter_ghee",
+    "af_cabbage_pumpkin",
+    "af_cabbage_rolls_dolma",
+    "af_cakes",
+    "af_cakes_and_pastries",
+    "af_cakes_cakes",
+    "af_candies_by_weight",
+    "af_candy_sets",
+    "af_canned_mushrooms",
+    "af_capsules_for_washing",
+    "af_carrot",
+    "af_caviar_snacks",
+    "af_cellulose",
+    "af_cereals",
+    "af_chebureks_boreks_samsa",
+    "af_cheese_and_milk_symphony",
+    "af_chewing_gum",
+    "af_chicory_vegetable_drinks",
+    "af_childrens_first_aid_kit",
+    "af_chilled_fish",
+    "af_chocolate_bars",
+    "af_chocolate_confectionery",
+    "af_chocolate_eggs",
+    "af_chocolate_paste",
+    "af_chocolate_sweets",
+    "af_chocolate_tile",
+    "af_classical",
+    "af_cocktails",
+    "af_cocoa_hot_chocolate",
+    "af_coconut_milk",
+    "af_coffee",
+    "af_cold_teas_and_coffee",
+    "af_compotes",
+    "af_confectionery",
+    "af_cookies_bars_bread",
+    "af_cooking_dishes",
+    "af_corn_legumes_asparagus",
+    "af_cottage_cheese",
+    "af_cotton_candy",
+    "af_cotton_pads_and_sticks",
+    "af_crab_sticks",
+    "af_crackers",
+    "af_cream",
+    "af_cream_and_milk_ice_cream",
+    "af_cream_cheese",
+    "af_creams_and_serums",
+    "af_creams_lotions",
+    "af_crisps",
+    "af_croissants",
+    "af_cupcakes_and_muffins",
+    "af_cupcakes_muffins",
+    "af_curd_curds",
+    "af_cutlets_and_meatballs",
+    "af_dark_filtered",
+    "af_deodorants_and_antiperspirants",
+    "af_desserts_puddings_jelly",
+    "af_diapers",
+    "af_dough",
+    "af_dried_fruits",
+    "af_dried_smoked",
+    "af_drink_yogurt",
+    "af_drinking_with_additives",
+    "af_drumic_drinking",
+    "af_dry_breakfast",
+    "af_dry_cream",
+    "af_drying_bagels_crackers",
+    "af_duck_goose_quail_etc",
+    "af_dumplings_and_ravioli",
+    "af_dumplings_dumplings",
+    "af_egg",
+    "af_energy",
+    "af_everything_for_bbq_and_kebabs",
+    "af_exotic",
+    "af_farm_dairy_products",
+    "af_farm_drinks",
+    "af_farm_fruit_snacks",
+    "af_farm_honey",
+    "af_farm_meat_products",
+    "af_farm_shop",
+    "af_farm_vegetables_fruits",
+    "af_fast_and_tasty",
+    "af_festive_sweets",
+    "af_feta_cheese",
+    "af_fillers_cats",
+    "af_fish",
+    "af_flour",
+    "af_flour_for_baking",
+    "af_food_storage",
+    "af_for_a_picnic",
+    "af_for_babies",
+    "af_for_bathroom_and_toilets",
+    "af_for_cleaning_pipes",
+    "af_for_cleaning_the_house",
+    "af_for_cleaning_washing_machines",
+    "af_for_clothes_and_linen",
+    "af_for_glasses_and_mirrors",
+    "af_for_home",
+    "af_for_home_and_kitchen",
+    "af_for_kitchen",
+    "af_for_shoes_and_accessories",
+    "af_for_surfaces",
+    "af_for_the_holiday",
+    "af_fresh_bread",
+    "af_from_fish",
+    "af_from_scale_and_pollution",
+    "af_from_whole_grain_flour",
+    "af_frozen_gifts_of_nature",
+    "af_fruit",
+    "af_fruit_canned_food",
+    "af_fruit_ice",
+    "af_fruit_puree",
+    "af_fruits_and_vegetables_from_the_farm",
+    "af_fruits_berries",
+    "af_garbage_bags",
+    "af_gelatin",
+    "af_gingerbread",
+    "af_goat_sheep_milk",
+    "af_greenery",
+    "af_grocery_everything_at_hand",
+    "af_groups",
+    "af_ham",
+    "af_handmade_by_airba_fresh",
+    "af_hearty_baked_goods_from_our_bakery",
+    "af_honey",
+    "af_horsemeat",
+    "af_hot_dishes_straight_from_the_kitchen",
+    "af_house_care_and_accessories",
+    "af_hummus",
+    "af_hygiene_for_childrens",
+    "af_ice",
+    "af_in_a_cut_and_for_sandwich",
+    "af_instant_noodles",
+    "af_intimate_hygiene",
+    "af_jam",
+    "af_jam_honey",
+    "af_jam_without_sugar",
+    "af_jogurt_is_thick",
+    "af_kefir_and_sour_milk",
+    "af_ketchup",
+    "af_kitchen_accessories",
+    "af_knives_graters_boards",
+    "af_kozinaki_halva",
+    "af_kvass_and_comable",
+    "af_lavash_and_cakes",
+    "af_ledes_drage",
+    "af_legumes",
+    "af_lemonades_and_tonics",
+    "af_light_filtered",
+    "af_light_not_filtered",
+    "af_lip_care",
+    "af_liqueurs",
+    "af_low_alcohol",
+    "af_main_courses",
+    "af_make_up_removal",
+    "af_makeup",
+    "af_mantoux_khinkali",
+    "af_marinades",
+    "af_marmelad",
+    "af_masks_scrubs",
+    "af_mayonnaise_horseradish_mustard",
+    "af_meat",
+    "af_meat_and_poultry",
+    "af_meat_puree",
+    "af_meat_shop_airba_fresh",
+    "af_meat_snacks",
+    "af_meatballs_and_meatballs",
+    "af_milk",
+    "af_milk_condensed_and_cocktails",
+    "af_mineral",
+    "af_mixtures_mashed_potatoes",
+    "af_morning_starts_with_airba_fresh",
+    "af_mozzarella_burrata_strachatella",
+    "af_mugs",
+    "af_mushrooms",
+    "af_mutton",
+    "af_napkins_and_paper_scarves",
+    "af_national_delicacies",
+    "af_national_desserts",
+    "af_national_drinks",
+    "af_national_pasta",
+    "af_natural_juices",
+    "af_nectars",
+    "af_new_cognac",
+    "af_new_gin",
+    "af_new_rom",
+    "af_new_shampoos",
+    "af_new_tequila",
+    "af_new_toothpaste",
+    "af_new_vodka",
+    "af_new_whiskey",
+    "af_non_alcoholic_wine",
+    "af_nonalcoholic_beer",
+    "af_not_for_sale",
+    "af_nuts",
+    "af_olive_oil_for_dressing",
+    "af_olive_oil_for_frying",
+    "af_olives",
+    "af_on_the_sourdough_craft",
+    "af_onion_garlic",
+    "af_oriental_sweets",
+    "af_other_fresh_vegetables",
+    "af_pads_and_tampons",
+    "af_paning",
+    "af_panini_and_sandwiches_airba_fresh",
+    "af_paper_towels",
+    "af_parmesan",
+    "af_pasta",
+    "af_paste",
+    "af_paste_chewing",
+    "af_pastes_mashed_potatoes",
+    "af_pastries_and_desserts_for_tea",
+    "af_peanut_paste",
+    "af_peas_corn_beans",
+    "af_pepper_eggplant_zucchini",
+    "af_pickles_marinade",
+    "af_pies_and_desserts",
+    "af_pies_stroll",
+    "af_pies_stroll_ready_food",
+    "af_pink",
+    "af_pizza",
+    "af_pork",
+    "af_porridge",
+    "af_potatoes_battles",
+    "af_powers_and_gels",
+    "af_preparation_and_storage_of_food",
+    "af_product_for",
+    "af_products_sales",
+    "af_protein_bars",
+    "af_puff_pastries_and_danish_pastries",
+    "af_puree_berry_fruit",
+    "af_rabbit",
+    "af_radish_radishes_celery",
+    "af_red_wine",
+    "af_rice",
+    "af_rinsers",
+    "af_rolls_sushi",
+    "af_salad_mixture",
+    "af_salads_from_the_chefs",
+    "af_salt",
+    "af_salted_tomatoes",
+    "af_salty",
+    "af_sandwiches_paninis_and_burgers",
+    "af_sauces",
+    "af_sauerkraut_and_kimchi",
+    "af_sausages",
+    "af_sausages_sausages_bindings",
+    "af_seafood",
+    "af_seafood_appetizers",
+    "af_seasonings",
+    "af_seeds_seeds",
+    "af_semi_hard",
+    "af_sephir_meringue",
+    "af_shaving_and_depilation_products",
+    "af_shower_gels_mousses",
+    "af_shrimp_lobster_sea_cocktails",
+    "af_smoked_suluguni_chechil",
+    "af_snacks",
+    "af_soap",
+    "af_soft_melted",
+    "af_soju",
+    "af_sokom_containing_drinks",
+    "af_solid",
+    "af_sorbet",
+    "af_soups_and_second_dishes",
+    "af_soups_broths",
+    "af_sour_cream",
+    "af_sparkling_water",
+    "af_spices_and_spices",
+    "af_sponges_washcloths",
+    "af_spreads_margarines",
+    "af_stain_ups_and_bleach",
+    "af_steaks",
+    "af_stern",
+    "af_stern_cats",
+    "af_straw_crackers",
+    "af_strips_nuggets_and_chicken_popcorn",
+    "af_styling_products",
+    "af_sugar_sugar_substitutes",
+    "af_sunflower_oil",
+    "af_superfoods",
+    "af_supervisor_air_conditioners",
+    "af_sweets",
+    "af_syrups_and_toppings",
+    "af_table_setting",
+    "af_tarts_tartlets_and_grissini",
+    "af_taste_of_the_steppes_and_traditions",
+    "af_tea",
+    "af_tea_and_coffee_collection",
+    "af_the_beef_chilled",
+    "af_the_beef_is_frozen",
+    "af_the_chicken_is_cooled",
+    "af_the_chicken_is_frozen",
+    "af_the_fish_is_frozen",
+    "af_therapeutic",
+    "af_time_for_tea",
+    "af_tinctures",
+    "af_toilet_paper",
+    "af_tomatoes_cucumbers",
+    "af_toothbrushes_and_accessories",
+    "af_toys_for_cats",
+    "af_trains_gas_stations",
+    "af_treats_for_cats",
+    "af_treats_for_dogs",
+    "af_turkey",
+    "af_turkish_delight",
+    "af_unsweetened_pies",
+    "af_useful",
+    "af_useful_little_things",
+    "af_useful_pastes_and_spreads",
+    "af_vegetable_cheese",
+    "af_vegetable_cutlets",
+    "af_vegetable_milk",
+    "af_vegetable_oils",
+    "af_vegetable_pickles",
+    "af_vegetable_puree",
+    "af_vegetable_sauces_and_dressings",
+    "af_vegetables",
+    "af_vegetables_canned_food",
+    "af_velnes_and_relaxation",
+    "af_vinegar",
+    "af_vitamins",
+    "af_waffles",
+    "af_water_without_gas",
+    "af_wet_wipes",
+    "af_white_wine",
+    "af_wine_sparkling_and_fruit",
+    "af_with_fillers",
+    "af_with_mold",
+    "af_womens",
+    "af_zrazy_and_schnitzels"
+  ],
+  "brands": {
+    "Airba Fresh": 266,
+    "Приправыч": 84,
+    "President": 55,
+    "FoodMaster": 54,
+    "Яшкино": 49,
+    "Bonduelle": 48,
+    "Roshen": 48,
+    "ФрутоНяня": 47,
+    "Рахат": 44,
+    "Mfood.kz": 44,
+    "Barilla": 43,
+    "Савушкин": 42,
+    "Makfa": 42,
+    "Maggi": 41,
+    "Paclan": 40,
+    "Synergetic": 39,
+    "Kotanyi": 38,
+    "Lay's": 37,
+    "Агуша": 35,
+    "Фрекен Бок": 34,
+    "KazBeef": 34,
+    "Greenfield": 32,
+    "Мистраль": 32,
+    "Белая река": 31,
+    "Санта Бремор": 30,
+    "Бижан": 30,
+    "3 желания": 30,
+    "Felix": 29,
+    "Победа": 28,
+    "Tess": 27,
+    "Hochland": 26,
+    "Эстетика вкуса": 26,
+    "Аксай нан": 25,
+    "Ярмарка": 25,
+    "Цесна": 25,
+    "Ulker": 25,
+    "Lorado": 24,
+    "Увелка": 24,
+    "Шин-Лайн": 24,
+    "Epica": 24,
+    "Меридиан": 24,
+    "Kinder": 23,
+    "Ого!": 23,
+    "Дядя Ваня": 23,
+    "АС": 23,
+    "Фрукт продукт": 23,
+    "FitnesShock": 23,
+    "Чудо": 23,
+    "NOW FOODS": 23,
+    "Expert": 22,
+    "Fresh House": 22,
+    "Инмарко": 22,
+    "АКФ": 22,
+    "Heinz": 22,
+    "Adal": 22,
+    "Mondelez": 21,
+    "Ahmad Tea": 21,
+    "Podravka": 21,
+    "Orbit": 20,
+    "Kalleh": 20,
+    "Sen Soy": 20,
+    "Kotex": 20,
+    "Керемет": 20,
+    "Fleur Alpine": 20,
+    "NO BRAND": 20,
+    "MODNYE KONSERVY": 20,
+    "Простоквашино": 20,
+    "Agro Fresh": 19,
+    "Трапеза": 19,
+    "Dr.Galamilk": 19,
+    "Natige": 19,
+    "Milka": 19,
+    "Piko": 18,
+    "Haribo": 18,
+    "Vici": 18,
+    "Конфетки-Бараночки": 18,
+    "Nestle": 18,
+    "Jacobs": 18,
+    "Perfetti Van Mell": 18,
+    "Colgate": 18,
+    "АЛАН": 18,
+    "Mr.DJEMIUS": 18,
+    "MeatUnion": 18,
+    "Брест Литовск": 18,
+    "Aroy-D": 17,
+    "Махеевъ": 17,
+    "Dr.Bakers": 17,
+    "Bite": 17,
+    "Мамины полуфабрикаты": 17,
+    "Сады Придонья": 17,
+    "Purina One": 17,
+    "Chirton": 17,
+    "Filippo Berio": 17,
+    "YokoSun": 17,
+    "Passim": 17,
+    "Granoro": 17,
+    "Активиа": 17,
+    "Здорово": 16,
+    "Kerasys": 16,
+    "Натахтари": 16
+  },
+  "total_skus": 7490
+}
