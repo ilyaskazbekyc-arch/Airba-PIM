@@ -8,7 +8,7 @@
 - **TypeScript**
 - **Tailwind CSS**
 - **Zustand** — state management с персистентностью в localStorage
-- **Claude AI (claude-sonnet-4-20250514)** — ядро нейминга
+- **Claude AI (claude-sonnet-4-20250514)** — ядро нейминга, сейчас поменял на gemini 2.5 flash API
 - **SheetJS (xlsx)** — парсинг и экспорт Excel
 
 ## Архитектура
