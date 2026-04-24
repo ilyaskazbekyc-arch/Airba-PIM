@@ -124,13 +124,23 @@ ${RESPONSE_SCHEMA}`
 
       const text = data.candidates?.[0]?.content?.parts?.[0]?.text || ''
 
-      let parsed
+    let parsed
       try {
-        parsed = JSON.parse(text)
+        // Strip markdown code blocks if present
+        const clean = text
+          .replace(/^```json\s*/i, '')
+          .replace(/^```\s*/i, '')
+          .replace(/```\s*$/i, '')
+          .trim()
+        parsed = JSON.parse(clean)
       } catch {
         const jsonMatch = text.match(/\{[\s\S]*\}/)
         if (jsonMatch) {
-          parsed = JSON.parse(jsonMatch[0])
+          try {
+            parsed = JSON.parse(jsonMatch[0])
+          } catch {
+            throw new Error('JSON parse failed')
+          }
         } else {
           throw new Error('JSON parse failed')
         }
