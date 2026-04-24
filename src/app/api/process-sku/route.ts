@@ -20,30 +20,30 @@ const SYSTEM_PROMPT = `Ты — Senior PIM Architect для Airba Fresh. Тво�
 - review: есть сомнения — используй review_needed: true и опиши issue_reason
 - not_found: невозможно обработать
 
-ВАЖНО: Верни ТОЛЬКО валидный JSON-объект. Без markdown, без \`\`\`json, без пояснений. Начинай сразу с {`
+Верни ТОЛЬКО валидный JSON-объект. Без markdown, без пояснений.`
 
-const RESPONSE_SCHEMA = `{
-  "barcode": "string",
-  "source_name": "string",
-  "clean_source_name": "string",
-  "found_product_name": "string",
-  "our_category": "string",
-  "our_family": "string",
-  "brand": "string",
-  "entity": "string",
-  "characteristic": "string",
-  "weight_or_qty": "string",
-  "is_weighted": false,
-  "new_name": "string",
-  "match_source": "supplier_spec",
-  "status": "ok",
-  "review_needed": false,
-  "issue_reason": "",
-  "duplicate_flag": false,
-  "description": "",
-  "price": "",
-  "confidence": 0.90
-}`
+const RESPONSE_SCHEMA = {
+  barcode: 'string',
+  source_name: 'string',
+  clean_source_name: 'string',
+  found_product_name: 'string',
+  our_category: 'string',
+  our_family: 'string',
+  brand: 'string',
+  entity: 'string',
+  characteristic: 'string',
+  weight_or_qty: 'string',
+  is_weighted: false,
+  new_name: 'string',
+  match_source: 'supplier_spec',
+  status: 'ok',
+  review_needed: false,
+  issue_reason: '',
+  duplicate_flag: false,
+  description: '',
+  price: '',
+  confidence: 0.90,
+}
 
 function loadKnowledgeBase() {
   try {
@@ -56,10 +56,10 @@ function loadKnowledgeBase() {
 }
 
 export async function POST(req: NextRequest) {
-  const apiKey = process.env.GEMINI_API_KEY
+  const apiKey = process.env.OPENAI_API_KEY
   if (!apiKey) {
     return NextResponse.json({
-      error: 'GEMINI_API_KEY not configured. Add it in Vercel → Settings → Environment Variables.'
+      error: 'OPENAI_API_KEY not configured. Add it in Vercel → Settings → Environment Variables.'
     }, { status: 500 })
   }
 
@@ -89,58 +89,47 @@ ${brandsList}
   const results = []
 
   for (const sku of skus) {
-    const prompt = `${SYSTEM_PROMPT}
-
-${contextBlock}
+    const userMessage = `${contextBlock}
 
 Обработай SKU:
 ${JSON.stringify(sku, null, 2)}
 
-Верни JSON строго в этом формате (только объект, без markdown):
-${RESPONSE_SCHEMA}`
+Верни JSON в формате: ${JSON.stringify(RESPONSE_SCHEMA)}`
 
     try {
-      const response = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`,
-        {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            contents: [{ parts: [{ text: prompt }] }],
-            generationConfig: {
-              temperature: 0.1,
-              maxOutputTokens: 1000,
-              responseMimeType: 'application/json',
-            },
-          }),
-        }
-      )
+      const response = await fetch('https://api.openai.com/v1/chat/completions', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': `Bearer ${apiKey}`,
+        },
+        body: JSON.stringify({
+          model: 'gpt-4o-mini',
+          temperature: 0.1,
+          max_tokens: 1000,
+          response_format: { type: 'json_object' },
+          messages: [
+            { role: 'system', content: SYSTEM_PROMPT },
+            { role: 'user', content: userMessage },
+          ],
+        }),
+      })
 
       const data = await response.json()
 
       if (!response.ok) {
-        throw new Error(data.error?.message || 'Gemini API error')
+        throw new Error(data.error?.message || 'OpenAI API error')
       }
 
-      const text = data.candidates?.[0]?.content?.parts?.[0]?.text || ''
+      const text = data.choices?.[0]?.message?.content || ''
 
-    let parsed
+      let parsed
       try {
-        // Strip markdown code blocks if present
-        const clean = text
-          .replace(/^```json\s*/i, '')
-          .replace(/^```\s*/i, '')
-          .replace(/```\s*$/i, '')
-          .trim()
-        parsed = JSON.parse(clean)
+        parsed = JSON.parse(text)
       } catch {
         const jsonMatch = text.match(/\{[\s\S]*\}/)
         if (jsonMatch) {
-          try {
-            parsed = JSON.parse(jsonMatch[0])
-          } catch {
-            throw new Error('JSON parse failed')
-          }
+          parsed = JSON.parse(jsonMatch[0])
         } else {
           throw new Error('JSON parse failed')
         }
